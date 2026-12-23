@@ -1,1 +1,1 @@
-[{"route":"European Sleeper","headsign":"Brussel-Zuid","mode":"train","times":[{"t":"07:15","days":[false,false,false,false,false,true,false]}]}]
+[{"route":"European Sleeper","headsign":"Brussel-Zuid","mode":"train","times":[{"t":"07:11","days":[false,true,false,false,false,false,false]},{"t":"07:14","days":[false,false,false,true,false,false,false]},{"t":"07:15","days":[false,false,false,false,false,true,false]}]},{"route":"European Sleeper","headsign":"Milano Certosa","mode":"train","times":[{"t":"22:36","days":[false,false,false,true,false,false,false]}]}]
